@@ -1,4 +1,4 @@
-hey there! welcome to vanish.
+hey there! welcome to vanish..
 
 # brief explanation
 Vanish is a **FREE** & **SIMPLE** raiding tool. focused on raiding discord servers. (obviously) our main goal is to provide a free alternative to paid or "premium" raiders. vanish is 100% free and will remain like that forever.
