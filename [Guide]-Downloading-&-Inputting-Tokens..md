@@ -7,18 +7,18 @@
 3. **How to i input tokens in file? You put them like the example below**
 
 **right token inputs**
-`
+```
 Example Token (Not real)
 Example Token (Not real)
 Example Token (Not real)
-`
+```
 **Each line = a new token(s). make sure nothing is infront or behind token(s), like example below**
 
 **Wrong token inputs**
-`
+```
 "Example Token (Not real)"
 TOKEN Example Token (Not real)
 'Example Token (Not real)'
-`
+```
 
 Thats it for this Page. Thanks for reading
