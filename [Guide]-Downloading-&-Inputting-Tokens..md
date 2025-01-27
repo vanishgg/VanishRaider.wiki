@@ -4,7 +4,8 @@
 # Inputting tokens
 1. **what are tokens? a token is like a key to your discord account so tokens are discord accounts**
 2. **how can i get tokens? You can buy them(best method) or make them. (making them after a while you will get phone number locked for each new account you make**
-3. **How to i input tokens in file? You put them like the example below**
+3. **Make sure tokens are in the server you are trying to raid**
+4. **How to i input tokens in file? You put them like the example below**
 
 **right token inputs**
 ```
